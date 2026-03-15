@@ -1,0 +1,131 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+.father{
+    height: 100vh;
+    width: 100%;
+    background-image: url(../images/s.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#header{
+    width: 100%;
+    height: 60px;
+    display: flex;
+    gap: 460px;
+    justify-content: space-around;
+
+}
+
+
+
+#ul-header{
+    display:flex;
+    gap: 30px;
+    list-style: none;
+}
+
+#ul-header li{
+cursor: pointer;
+    margin-top: 18px;
+    color: rgb(184, 71, 71);
+}
+#ul-header li:hover{
+    color: rgb(180, 180, 9);
+}
+
+#a1-header{
+  color:  rgb(229, 10, 94);
+}
+
+.hiddenone{
+    width:150px;
+    height:160px;
+    background-color: rgb(100, 99, 99);
+    display:none;
+    position:absolute;
+  
+}
+
+.away:hover .hiddenone{
+    display:block;
+}
+.hiddenone  ul{
+    list-style: none;
+margin-top: 3px;
+
+}
+.hiddenone  ul li{
+  color:  rgb(255, 255, 255);
+    
+    margin-top: 15px;
+    margin-left: 10px;
+}
+
+.away:hover .hiddenone{
+    display: block;
+}
+.hero-section{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% , -50%);
+}
+
+.hero-content h3{
+text-align: center;
+    font-size: 23px;
+    margin-bottom: 10px;
+    color: white;
+}
+
+.hero-content p{
+    margin-top: 15px;
+text-align: center;
+color: white;
+
+}
+.custom-hero{
+    display: flex;
+  gap: 20px;
+    justify-content: center;
+}
+.btn-hero{
+    width: 110px;
+    height: 50px;
+    background-color: rgb(252, 252, 252);
+    border-radius: 7px;
+    cursor: pointer;
+    background-color: rgb(167, 167, 138);
+transition: 0.5s;
+}
+.btn-hero2{
+    background-color: transparent;
+    color:white ;
+    border: 0.1px solid white;
+}
+.btn-hero:hover{
+    background-color:white ;
+    color: black;
+}
+
+.second{
+    position: relative;
+}
+
+.papa{
+    margin-top: 150px;
+    display: flex;
+ gap: 100px;
+ 
+margin-left: 200px;
+}
+
+
+.pater{
+    display: flex;
+    gap: 50px;
+justify-content: center;    
+}
